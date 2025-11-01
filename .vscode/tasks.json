@@ -2,7 +2,7 @@
     "version": "2.0.0",
     "tasks": [
         {
-            "label": "Update cloudproject",
+            "label": "Update cloudclassifier",
             "type": "shell",
             "command": "pip install -e .",
             "group": {

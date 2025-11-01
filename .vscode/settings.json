@@ -2,8 +2,8 @@
     "VsCodeTaskButtons.showCounter": true,
     "VsCodeTaskButtons.tasks" : [
     {
-        "label": "Update cloudproject",
-        "task": "Update cloudproject",
+        "label": "Update cloudclassifier",
+        "task": "Update cloudclassifier",
         "description": "A description of the task when viewing the task list in the Quick Pick Menu",
         "color": "warning"
     }

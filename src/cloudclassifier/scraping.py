@@ -9,7 +9,6 @@ from urllib.parse import urlparse
 import requests
 from PIL import Image
 from selenium import webdriver
-from selenium.common.exceptions import TimeoutException
 from selenium.webdriver.chrome.options import Options
 from selenium.webdriver.common.by import By
 
